@@ -20,7 +20,7 @@ public final class HotbarLightsHud {
     public static void extract(GuiGraphicsExtractor graphics, DeltaTracker delta) {
         if (!FestiveConfig.get().hotbarLights) return;
         Minecraft mc = Minecraft.getInstance();
-        if (mc.options.hideGui || mc.player == null || mc.player.isSpectator()) return;
+        if (mc.player == null || mc.player.isSpectator()) return;
 
         int screenW = mc.getWindow().getGuiScaledWidth();
         int screenH = mc.getWindow().getGuiScaledHeight();
