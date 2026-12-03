@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "key": {
+    "C": "festivefrost:candy_cane"
+  },
+  "result": {
+    "id": "festivefrost:candy_cane_block",
+    "count": 1
+  }
+}

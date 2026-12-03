@@ -1,0 +1,22 @@
+{
+  "itemGroup.festivefrost": "Festive Frost",
+  "item.festivefrost.candy_cane": "Candy Cane",
+  "item.festivefrost.candy_cane.lore": "Sugar rush! Grants Speed for 15s.",
+  "item.festivefrost.gingerbread_cookie": "Gingerbread Cookie",
+  "item.festivefrost.gingerbread_cookie.lore": "Run, run, as fast as you can...",
+  "item.festivefrost.hot_cocoa": "Hot Cocoa",
+  "item.festivefrost.hot_cocoa.lore": "Warms you right up. Regeneration + Fire Resistance.",
+  "item.festivefrost.mystery_gift": "Mystery Gift",
+  "item.festivefrost.mystery_gift.lore": "Right-click to unwrap! Nice list or naughty list?",
+  "item.festivefrost.festive_star": "Festive Star",
+  "item.festivefrost.festive_star.lore": "The perfect tree topper.",
+  "block.festivefrost.candy_cane_block": "Candy Cane Block",
+  "block.festivefrost.gingerbread_block": "Gingerbread Block",
+  "block.festivefrost.present_block": "Present",
+  "block.festivefrost.red_ornament_block": "Red Ornament Block",
+  "block.festivefrost.gold_ornament_block": "Gold Ornament Block",
+  "block.festivefrost.blue_ornament_block": "Blue Ornament Block",
+  "hud.festivefrost.days_left": "❄ %s days until Christmas",
+  "hud.festivefrost.christmas_eve": "❄ Christmas Eve! 1 day to go",
+  "hud.festivefrost.merry_christmas": "★ Merry Christmas! ★"
+}

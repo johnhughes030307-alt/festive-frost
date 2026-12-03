@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "festivefrost",
+  "version": "${version}",
+  "name": "Festive Frost",
+  "description": "A cozy Christmas mod: candy canes, gingerbread, hot cocoa, mystery gifts, glowing ornament blocks, a full Christmas GUI reskin and a festive HUD with twinkling hotbar lights, gentle snowfall and a Christmas countdown.",
+  "authors": [
+    "Festive Frost Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/festivefrost/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.festivefrost.FestiveFrost"
+    ],
+    "client": [
+      "com.festivefrost.client.FestiveFrostClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

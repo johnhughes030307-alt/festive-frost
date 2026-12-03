@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    "PRP",
+    "PPP"
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "G": "minecraft:gold_nugget",
+    "R": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "festivefrost:mystery_gift",
+    "count": 2
+  }
+}

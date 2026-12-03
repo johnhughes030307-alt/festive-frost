@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " N ",
+    "GDG",
+    " G "
+  ],
+  "key": {
+    "N": "minecraft:gold_nugget",
+    "G": "minecraft:glass",
+    "D": "minecraft:blue_dye"
+  },
+  "result": {
+    "id": "festivefrost:blue_ornament_block",
+    "count": 4
+  }
+}
