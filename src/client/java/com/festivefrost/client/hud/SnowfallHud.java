@@ -16,7 +16,7 @@ public final class SnowfallHud {
         FestiveConfig cfg = FestiveConfig.get();
         if (!cfg.snowfall) return;
         Minecraft mc = Minecraft.getInstance();
-        if (mc.options.hideGui || mc.player == null) return;
+        if (mc.player == null) return;
 
         int w = mc.getWindow().getGuiScaledWidth();
         int h = mc.getWindow().getGuiScaledHeight();
