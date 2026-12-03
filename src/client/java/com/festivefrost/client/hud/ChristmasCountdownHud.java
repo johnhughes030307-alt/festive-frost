@@ -22,7 +22,7 @@ public final class ChristmasCountdownHud {
     public static void extract(GuiGraphicsExtractor graphics, DeltaTracker delta) {
         if (!FestiveConfig.get().showCountdown) return;
         Minecraft mc = Minecraft.getInstance();
-        if (mc.options.hideGui || mc.player == null) return;
+        if (mc.player == null) return;
 
         Font font = mc.font;
         Component text = message(LocalDate.now());
